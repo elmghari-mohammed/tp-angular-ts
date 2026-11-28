@@ -1,0 +1,14 @@
+<section class="categories">
+  <h2>Catégories</h2>
+  <div class="chips">
+    @for (category of categories; track category.id) {
+      <button
+        type="button"
+        [class.active]="selected() === category.id"
+        (click)="select(category.id)"
+      >
+        {{ category.label }}
+      </button>
+    }
+  </div>
+</section>

@@ -1,25 +1,13 @@
 import { Component } from '@angular/core';
-
-type Task = {
-  id: number;
-  title: string;
-};
+import { CartService } from '../services/cart.service';
 
 @Component({
-  imports: [],
   selector: 'app-header',
-  styleUrl: './header.scss',
   templateUrl: './header.html',
+  styleUrl: './header.scss',
 })
 export class Header {
-  title = 'Taskflow';
-  canDelete = true;
-  tasks: Task[] = [
-    { id: 1, title: 'test 1' },
-    { id: 2, title: 'Lire le cours Angular' },
-  ];
+  title = 'Mon Catalogue';
 
-  rename() {
-    this.title = 'Mes tâches';
-  }
+  constructor(readonly cart: CartService) {}
 }

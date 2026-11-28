@@ -1,13 +1,12 @@
-<app-header />
+<div class="layout">
+  <app-aside />
 
-<p>home works!</p>
-
-<p><a routerLink="/task">Aller à la page Task (signals set/update)</a></p>
-
-<button type="button" (click)="afficherAbout.set(!afficherAbout())">
-  Afficher / masquer About
-</button>
-
-@if (afficherAbout()) {
-  <app-about />
-}
+  <section class="content">
+    <app-categories
+      [selected]="selectedCategory()"
+      (selectedChange)="selectedCategory.set($event)"
+    />
+    <app-products [category]="selectedCategory()" />
+    <app-cart />
+  </section>
+</div>

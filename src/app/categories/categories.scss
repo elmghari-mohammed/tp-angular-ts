@@ -1,0 +1,28 @@
+.categories {
+  margin-bottom: 1rem;
+}
+
+.categories h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.chips {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chips button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.chips button.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}

@@ -1,14 +1,15 @@
-import { Component, forwardRef, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
-import { About } from '../about/about';
-import { Header } from '../header/header';
+import { Component, signal } from '@angular/core';
+import { Aside } from '../aside/aside';
+import { Categories } from '../categories/categories';
+import { Products } from '../products/products';
+import { Cart } from '../cart/cart';
 
 @Component({
-  imports: [forwardRef(() => About), Header, RouterLink],
+  imports: [Aside, Categories, Products, Cart],
   selector: 'app-home',
   styleUrl: './home.scss',
   templateUrl: './home.html',
 })
 export class Home {
-  protected readonly afficherAbout = signal(false);
+  readonly selectedCategory = signal('all');
 }

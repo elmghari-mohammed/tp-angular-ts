@@ -1,13 +1,4 @@
-<h1>{{ title }}</h1>
-<button (click)="rename()">Renommer</button>
-<button [disabled]="!canDelete">Supprimer</button>
-
-@if (tasks.length === 0) {
-  <p class="empty">Aucune tâche pour l'instant</p>
-} @else {
-  <ul>
-    @for (task of tasks; track task.id) {
-      <li>{{ task.title }}</li>
-    }
-  </ul>
-}
+<header class="header">
+  <h1>{{ title }}</h1>
+  <span class="cart-badge">Panier : {{ cart.count() }}</span>
+</header>
