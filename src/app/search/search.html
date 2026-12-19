@@ -1,0 +1,25 @@
+<form class="search-form">
+  <label>
+    Email
+    <input
+      type="email"
+      [ngModel]="email()"
+      (ngModelChange)="email.set($event)"
+      name="email"
+      placeholder="Entrez votre email"
+    />
+  </label>
+
+  <label>
+    Nom
+    <input
+      type="text"
+      [ngModel]="nom()"
+      (ngModelChange)="nom.set($event)"
+      name="nom"
+      placeholder="Entrez votre nom"
+    />
+  </label>
+
+  <button type="button">Search</button>
+</form>
